@@ -5,6 +5,7 @@
 <br/>
 
 [![Live 3D Showcase](https://img.shields.io/badge/Live_3D_Showcase-Spatial--IMC-0ea5e9?style=for-the-badge)](https://fanwu-long.github.io/spatial-imc/)
+[![RoboWorld WorldNav](https://img.shields.io/badge/Embodied_Nav-RoboWorld_WorldNav-f59e0b?style=for-the-badge)](https://fanwu-long.github.io/roboworld-worldnav/)
 [![Kaggle Forensics](https://img.shields.io/badge/Showcase-Name_That_LLM-10b981?style=for-the-badge)](https://fanwu-long.github.io/name-that-llm/)
 [![20 FPS Agent](https://img.shields.io/badge/Video_Demo-Spatial--GGA-6366f1?style=for-the-badge)](https://fanwu-long.github.io/spatial-gga/)
 
@@ -25,12 +26,12 @@
       <sub>Multi-scene 3D reconstruction with graph-partitioned <b>Depth Anything 3 (ICLR'26)</b> + <b>CGRSB</b> spectral bisection + FastAPI <code>.PLY</code> export. Full <b>13-dataset (1,945 images)</b> benchmark: <code>61.15</code> IMC25 (<code>+9.60</code> vs COLMAP, <code>4.2×</code> faster), <code>-31%</code> peak GPU VRAM.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Fanwu-long/spatial-imc">
-        <img src="https://raw.githubusercontent.com/Fanwu-long/spatial-imc/main/docs/assets/stairs_3d_rescue.gif" alt="Spatial-IMC Textureless stairs Rescue" width="100%"/>
+      <a href="https://github.com/Fanwu-long/roboworld-worldnav">
+        <img src="https://raw.githubusercontent.com/Fanwu-long/roboworld-worldnav/main/docs/assets/worldnav_trajectory_demo.gif" alt="RoboWorld WorldNav SE(2) Trajectory Rollout" width="100%"/>
       </a>
       <br/>
-      <b><a href="https://github.com/Fanwu-long/spatial-imc">Textureless Rescue (stairs)</a></b> · <a href="https://fanwu-long.github.io/spatial-imc/#videos">Watch HD Video ↗</a><br/>
-      <sub>Traditional SfM (COLMAP / ALIKED+LG) registers <code>0/51</code> views on white walls and repetitive stairs; topology routing recovers <b>180,000 colored 3D staircase points in 3.5s</b> (<code>0.00 → 13.46</code>, <code>11.8×</code> lower rotation error).</sub>
+      <b><a href="https://github.com/Fanwu-long/roboworld-worldnav">RoboWorld · WorldNav (NeurIPS'26)</a></b> · <a href="https://fanwu-long.github.io/roboworld-worldnav/">Video Showcase ↗</a><br/>
+      <sub>SE(2) body-frame embodied navigation across <b>15,306 validation episodes</b>: CodaBench <code>3.49 → 45.220</code> (<code>val_unseen = 59.475</code>), split-horizon discovery (<code>+15.18</code>), and scene-grouped first-frame vision-length regression (<code>r = 0.30</code> vs text <code>0.00</code>).</sub>
     </td>
   </tr>
   <tr>
@@ -60,6 +61,7 @@
 | Repository | Domain | Highlights | Live Link |
 |---|---|---|---|
 | [**`spatial-imc`**](https://github.com/Fanwu-long/spatial-imc) | 3D Reconstruction · Feed-Forward 3D | `DA3 (ICLR'26)` + `CGRSB` + 13-dataset (`1,945` imgs) benchmark + FastAPI `.PLY` export (`40` tests, `5/5` Spec Gate) | [3D & Video Showcase](https://fanwu-long.github.io/spatial-imc/) |
+| [**`roboworld-worldnav`**](https://github.com/Fanwu-long/roboworld-worldnav) | Embodied Navigation · World Models | NeurIPS 2026 RoboPAD WorldNav: SE(2) control + scene-grouped vision-length regressor (`45.220` CodaBench, `15,306` eps, `13` tests, `5/5` Spec Gate) | [Trajectory Video Demo](https://fanwu-long.github.io/roboworld-worldnav/) |
 | [**`name-that-llm`**](https://github.com/Fanwu-long/name-that-llm) | LLM Attribution · Kaggle Forensics | Multi-backbone likelihoods + Sinkhorn + prompt-group DP + zero-GPU 200k stylometry (`28` tests, `5/5` Spec Gate) | [Decision Showcase](https://fanwu-long.github.io/name-that-llm/) |
 | [**`spatial-gga`**](https://github.com/Fanwu-long/spatial-gga) | Real-Time Agents · Systems | 20 FPS vision-to-action control + offline protocol twin & Kaggle packager (`15` tests) | [20 FPS Video Demo](https://fanwu-long.github.io/spatial-gga/) |
 | [**`airline-satisfaction`**](https://github.com/Fanwu-long/airline-satisfaction) | Calibration · Tabular ML | **ReviewFlow**: score calibration, conformal prediction & missingness under fixed review budgets (CI-verified) | [Study Index](https://github.com/Fanwu-long/airline-satisfaction/blob/main/docs/INDEX.md) |
