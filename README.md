@@ -1,31 +1,73 @@
-# Fanwu-long
+<div align="center">
 
-Data Science @ **USTC** · Focus: **3D Vision · World Models · Novel View Synthesis · ML Systems**
+<img src="assets/profile_banner.png" alt="Fanwu-long · 3D Vision, World Models & ML Systems" width="100%"/>
 
-[![Spatial-IMC 3D Showcase](https://img.shields.io/badge/Live_3D_Showcase-Spatial--IMC-0ea5e9)](https://fanwu-long.github.io/spatial-imc/)
-[![Name That LLM Showcase](https://img.shields.io/badge/Showcase-Name_That_LLM-10b981)](https://fanwu-long.github.io/name-that-llm/)
-[![Spatial-GGA Showcase](https://img.shields.io/badge/Video_Demo-Spatial--GGA-6366f1)](https://fanwu-long.github.io/spatial-gga/)
+<br/>
+
+[![Live 3D Showcase](https://img.shields.io/badge/Live_3D_Showcase-Spatial--IMC-0ea5e9?style=for-the-badge)](https://fanwu-long.github.io/spatial-imc/)
+[![Kaggle Forensics](https://img.shields.io/badge/Showcase-Name_That_LLM-10b981?style=for-the-badge)](https://fanwu-long.github.io/name-that-llm/)
+[![20 FPS Agent](https://img.shields.io/badge/Video_Demo-Spatial--GGA-6366f1?style=for-the-badge)](https://fanwu-long.github.io/spatial-gga/)
+
+</div>
 
 ---
 
-## Featured Engineering & Research Projects
+## Visual Showcase · Flagship Projects
 
-| Repository | Area | Engineering Summary & Measured Results | Interactive Showcase |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Fanwu-long/spatial-imc">
+        <img src="https://raw.githubusercontent.com/Fanwu-long/spatial-imc/main/docs/assets/ets_3d_turntable.gif" alt="Spatial-IMC 3D Reconstruction" width="100%"/>
+      </a>
+      <br/>
+      <b><a href="https://github.com/Fanwu-long/spatial-imc">Spatial-IMC</a></b> · <a href="https://fanwu-long.github.io/spatial-imc/">Live 3D &amp; Video Portal ↗</a><br/>
+      <sub>Multi-scene 3D reconstruction with graph-partitioned <b>Depth Anything 3 (ICLR'26)</b> + <b>CGRSB</b> spectral bisection + FastAPI <code>.PLY</code> export. Full <b>13-dataset (1,945 images)</b> benchmark: <code>61.15</code> IMC25 (<code>+9.60</code> vs COLMAP, <code>4.2×</code> faster), <code>-31%</code> peak GPU VRAM.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Fanwu-long/spatial-imc">
+        <img src="https://raw.githubusercontent.com/Fanwu-long/spatial-imc/main/docs/assets/stairs_3d_rescue.gif" alt="Spatial-IMC Textureless stairs Rescue" width="100%"/>
+      </a>
+      <br/>
+      <b><a href="https://github.com/Fanwu-long/spatial-imc">Textureless Rescue (stairs)</a></b> · <a href="https://fanwu-long.github.io/spatial-imc/#videos">Watch HD Video ↗</a><br/>
+      <sub>Traditional SfM (COLMAP / ALIKED+LG) registers <code>0/51</code> views on white walls and repetitive stairs; topology routing recovers <b>180,000 colored 3D staircase points in 3.5s</b> (<code>0.00 → 13.46</code>, <code>11.8×</code> lower rotation error).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Fanwu-long/name-that-llm">
+        <img src="https://raw.githubusercontent.com/Fanwu-long/name-that-llm/main/docs/assets/forensics_case_study.png" alt="Name That LLM Case Study" width="100%"/>
+      </a>
+      <br/>
+      <b><a href="https://github.com/Fanwu-long/name-that-llm">Name That LLM</a></b> · <a href="https://fanwu-long.github.io/name-that-llm/">Decision Portal ↗</a><br/>
+      <sub>18-class LLM authorship attribution (Kaggle): multi-backbone token log-likelihoods (<code>Qwen3.8-27B</code>), damped Sinkhorn calibration, injective prompt-group DP, and zero-GPU 200k orthogonal stylometry (<code>+0.0117</code> Gemini-4), governed by an automated negative-result Spec Gate.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Fanwu-long/spatial-gga">
+        <img src="https://raw.githubusercontent.com/Fanwu-long/spatial-gga/main/docs/assets/gga_live_gameplay.gif" alt="Spatial-GGA Live 20 FPS Gameplay" width="100%"/>
+      </a>
+      <br/>
+      <b><a href="https://github.com/Fanwu-long/spatial-gga">Spatial-GGA</a></b> · <a href="https://fanwu-long.github.io/spatial-gga/">20 FPS Video Portal ↗</a><br/>
+      <sub>Non-blocking 20 FPS browser game agent &amp; deterministic offline simulator harness: <b><code>0.048 ms</code> P95 step latency</b> (<code>&gt;4,000×</code> margin under 200 ms budget), 736–827 turns/s, automatic reset and stall recovery.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## All Public Engineering & Research Repositories
+
+| Repository | Domain | Highlights | Live Link |
 |---|---|---|---|
-| [**`spatial-imc`**](https://github.com/Fanwu-long/spatial-imc) | 3D Reconstruction · Feed-Forward 3D | Multi-scene 3D reconstruction combining **Depth Anything 3 (ICLR 2026)**, **CGRSB** confidence-guided spectral bisection, and Bundle Adjustment. Full **13-dataset (1,945 real images)** benchmark: **`61.15` macro IMC25** (`+9.60` vs. COLMAP, `4.2×` faster), rescues textureless `stairs` (`0.00 → 13.46`), **`-31%` peak GPU VRAM**, FastAPI `.PLY` export (`40` tests, `5/5` Spec Gate). | [3D & Video Portal](https://fanwu-long.github.io/spatial-imc/) |
-| [**`name-that-llm`**](https://github.com/Fanwu-long/name-that-llm) | LLM Attribution · Kaggle Forensics | 18-class LLM authorship forensics combining multi-backbone token log-likelihoods (`Qwen3.8-27B`), damped Sinkhorn calibration, injective prompt-group DP, and zero-GPU 200k orthogonal stylometry (**`+0.0117` Gemini-4**), governed by an automated negative-result Spec Gate (`28` tests, `5/5` Spec Gate). | [Decision Portal](https://fanwu-long.github.io/name-that-llm/) |
-| [**`spatial-gga`**](https://github.com/Fanwu-long/spatial-gga) | Real-Time Agents · Systems | 20 FPS non-blocking browser game agent & offline simulator harness: **`0.048 ms` P95 step latency** (`>4,000×` margin under 200 ms real-time budget), 736–827 turns/s, automatic reset and stall recovery (`15` tests). | [20 FPS Video Portal](https://fanwu-long.github.io/spatial-gga/) |
-| [**`airline-satisfaction`**](https://github.com/Fanwu-long/airline-satisfaction) | Calibration · Tabular ML | **ReviewFlow**: reproducible evaluation of score calibration, conformal prediction, missingness, and annual survey transfer under fixed human-review budgets (CI-verified numbers). | [Study Index](https://github.com/Fanwu-long/airline-satisfaction/blob/main/docs/INDEX.md) |
-| [**`EECS498`**](https://github.com/Fanwu-long/EECS498) | Computer Vision · Foundations | From-scratch PyTorch implementations for UMich EECS 498/598 (CNN, BN/Dropout, FCOS, Faster R-CNN, Transformers/ViT). | — |
+| [**`spatial-imc`**](https://github.com/Fanwu-long/spatial-imc) | 3D Reconstruction · Feed-Forward 3D | `DA3 (ICLR'26)` + `CGRSB` + 13-dataset (`1,945` imgs) benchmark + FastAPI `.PLY` export (`40` tests, `5/5` Spec Gate) | [3D & Video Showcase](https://fanwu-long.github.io/spatial-imc/) |
+| [**`name-that-llm`**](https://github.com/Fanwu-long/name-that-llm) | LLM Attribution · Kaggle Forensics | Multi-backbone likelihoods + Sinkhorn + prompt-group DP + zero-GPU 200k stylometry (`28` tests, `5/5` Spec Gate) | [Decision Showcase](https://fanwu-long.github.io/name-that-llm/) |
+| [**`spatial-gga`**](https://github.com/Fanwu-long/spatial-gga) | Real-Time Agents · Systems | 20 FPS vision-to-action control + offline protocol twin & Kaggle packager (`15` tests) | [20 FPS Video Demo](https://fanwu-long.github.io/spatial-gga/) |
+| [**`airline-satisfaction`**](https://github.com/Fanwu-long/airline-satisfaction) | Calibration · Tabular ML | **ReviewFlow**: score calibration, conformal prediction & missingness under fixed review budgets (CI-verified) | [Study Index](https://github.com/Fanwu-long/airline-satisfaction/blob/main/docs/INDEX.md) |
+| [**`EECS498`**](https://github.com/Fanwu-long/EECS498) | Computer Vision · Foundations | From-scratch PyTorch implementations (CNN, BN/Dropout, FCOS, Faster R-CNN, Transformers/ViT) | — |
 
 ---
 
-## Engineering Principles
+## Engineering Focus & Stack
 
-- **Leak-free evaluation & negative-result discipline:** GroupKFold / Leave-One-Dataset-Out CV, machine-checked experiment ledgers (`Spec Gate`), and documented rejection of hypotheses that fail validation.
-- **Systems profiling alongside accuracy:** Measure real GPU VRAM, latency scaling, and throughput; ship installable Python packages, FastAPI services, Docker setups, and unit/contract test suites.
-- **Verifiable visual artifacts:** Publish interactive browser viewers, downloadable `.PLY` files, and before/after demo videos rather than isolated tables.
-
-## Core Stack
-
-`Python` · `PyTorch` · `CUDA` · `COLMAP` · `Depth Anything 3` · `LightGlue` · `DINOv2` · `FastAPI` · `Docker` · `scikit-learn` · `CatBoost`
+- **Data Science @ USTC (University of Science and Technology of China)** — 3D Vision, World Models, Novel View Synthesis, and ML Systems.
+- **Core Stack:** `Python` · `PyTorch` · `CUDA` · `COLMAP` · `Depth Anything 3` · `LightGlue` · `DINOv2` · `FastAPI` · `Docker` · `scikit-learn` · `CatBoost`
