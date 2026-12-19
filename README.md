@@ -22,16 +22,16 @@
         <img src="https://raw.githubusercontent.com/Fanwu-long/spatial-imc/main/docs/assets/ets_3d_turntable.gif" alt="Spatial-IMC 3D Reconstruction" width="100%"/>
       </a>
       <br/>
-      <b><a href="https://github.com/Fanwu-long/spatial-imc">Spatial-IMC</a></b> · <a href="https://fanwu-long.github.io/spatial-imc/">Live 3D &amp; Video Portal ↗</a><br/>
-      <sub>Multi-scene 3D reconstruction with graph-partitioned <b>Depth Anything 3 (ICLR'26)</b> + <b>CGRSB</b> spectral bisection + FastAPI <code>.PLY</code> export. Full <b>13-dataset (1,945 images)</b> benchmark: <code>61.15</code> IMC25 (<code>+9.60</code> vs COLMAP, <code>4.2×</code> faster), <code>-31%</code> peak GPU VRAM.</sub>
+      <b><a href="https://github.com/Fanwu-long/spatial-imc">Spatial-IMC v3.7</a></b> · <a href="https://fanwu-long.github.io/spatial-imc/">Live 3D &amp; Video Portal ↗</a><br/>
+      <sub>Multi-scene 3D reconstruction &amp; 3DGS ingest engine: Two-Pass Clean BA + <b>Depth Anything 3 (ICLR'26)</b> + <b>CGRSB</b> + Sim(3) submap fusion + Capture QA + FastAPI Binary <code>.PLY</code>/3DGS export. <b>13 datasets (1,945 imgs)</b>: <code>61.15</code> IMC25 (<code>+9.60</code>, <code>4.2×</code> faster), <code>-31%</code> VRAM, live CI.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Fanwu-long/roboworld-worldnav">
         <img src="https://raw.githubusercontent.com/Fanwu-long/roboworld-worldnav/main/docs/assets/worldnav_trajectory_demo.gif" alt="RoboWorld WorldNav SE(2) Trajectory Rollout" width="100%"/>
       </a>
       <br/>
-      <b><a href="https://github.com/Fanwu-long/roboworld-worldnav">RoboWorld · WorldNav (NeurIPS'26)</a></b> · <a href="https://fanwu-long.github.io/roboworld-worldnav/">Video Showcase ↗</a><br/>
-      <sub>SE(2) body-frame embodied navigation across <b>15,306 validation episodes</b>: CodaBench <code>3.49 → 45.220</code> (<code>val_unseen = 59.475</code>), split-horizon discovery (<code>+15.18</code>), and scene-grouped first-frame vision-length regression (<code>r = 0.30</code> vs text <code>0.00</code>).</sub>
+      <b><a href="https://github.com/Fanwu-long/roboworld-worldnav">RoboWorld · WorldNav v2.0 (NeurIPS'26)</a></b> · <a href="https://fanwu-long.github.io/roboworld-worldnav/">Video Showcase ↗</a><br/>
+      <sub>SE(2) forward/inverse kinematics &amp; embodied navigation across <b>15,306 episodes</b>: CodaBench <code>3.49 → 45.220</code> (<code>val_unseen = 59.475</code>), split-horizon discovery (<code>+15.18</code>), and serializable <code>VisionLengthRegressor</code> (<code>r = 0.30</code> vs text <code>0.00</code>).</sub>
     </td>
   </tr>
   <tr>
@@ -40,8 +40,8 @@
         <img src="https://raw.githubusercontent.com/Fanwu-long/name-that-llm/main/docs/assets/forensics_case_study.png" alt="Name That LLM Case Study" width="100%"/>
       </a>
       <br/>
-      <b><a href="https://github.com/Fanwu-long/name-that-llm">Name That LLM</a></b> · <a href="https://fanwu-long.github.io/name-that-llm/">Decision Portal ↗</a><br/>
-      <sub>18-class LLM authorship attribution (Kaggle): multi-backbone token log-likelihoods (<code>Qwen3.8-27B</code>), damped Sinkhorn calibration, injective prompt-group DP, and zero-GPU 200k orthogonal stylometry (<code>+0.0117</code> Gemini-4), governed by an automated negative-result Spec Gate.</sub>
+      <b><a href="https://github.com/Fanwu-long/name-that-llm">Name That LLM v2.0</a></b> · <a href="https://fanwu-long.github.io/name-that-llm/">Decision Portal ↗</a><br/>
+      <sub>18-class LLM authorship forensics &amp; FastAPI auditing service: multi-backbone log-likelihoods (<code>Qwen3.8-27B</code>), Sinkhorn optimal transport, Hungarian injective matching, and zero-GPU 22-D/200k <code>OrthogonalStylometryClassifier</code> (<code>+0.0117</code> Gemini-4).</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Fanwu-long/spatial-gga">
@@ -60,9 +60,9 @@
 
 | Repository | Domain | Highlights | Live Link |
 |---|---|---|---|
-| [**`spatial-imc`**](https://github.com/Fanwu-long/spatial-imc) | 3D Reconstruction · Feed-Forward 3D | `DA3 (ICLR'26)` + `CGRSB` + 13-dataset (`1,945` imgs) benchmark + FastAPI `.PLY` export (`40` tests, `5/5` Spec Gate) | [3D & Video Showcase](https://fanwu-long.github.io/spatial-imc/) |
-| [**`roboworld-worldnav`**](https://github.com/Fanwu-long/roboworld-worldnav) | Embodied Navigation · World Models | NeurIPS 2026 RoboPAD WorldNav: SE(2) control + scene-grouped vision-length regressor (`45.220` CodaBench, `15,306` eps, `13` tests, `5/5` Spec Gate) | [Trajectory Video Demo](https://fanwu-long.github.io/roboworld-worldnav/) |
-| [**`name-that-llm`**](https://github.com/Fanwu-long/name-that-llm) | LLM Attribution · Kaggle Forensics | Multi-backbone likelihoods + Sinkhorn + prompt-group DP + zero-GPU 200k stylometry (`28` tests, `5/5` Spec Gate) | [Decision Showcase](https://fanwu-long.github.io/name-that-llm/) |
+| [**`spatial-imc`**](https://github.com/Fanwu-long/spatial-imc) | 3D Reconstruction · 3DGS Ingest | `v3.7.0`: Two-Pass Clean BA + `DA3 (ICLR'26)` + `CGRSB` + Sim(3) fusion + Capture QA + FastAPI Binary `.PLY`/3DGS (`60` tests, Live CI, `6/6` Spec Gate) | [3D & Video Showcase](https://fanwu-long.github.io/spatial-imc/) |
+| [**`roboworld-worldnav`**](https://github.com/Fanwu-long/roboworld-worldnav) | Embodied Navigation · World Models | `v2.0.0`: NeurIPS 2026 RoboPAD WorldNav — SE(2) forward/inverse kinematics + `VisionLengthRegressor` (`45.220` CodaBench, `15,306` eps, `17` tests, `5/5` Spec Gate) | [Trajectory Video Demo](https://fanwu-long.github.io/roboworld-worldnav/) |
+| [**`name-that-llm`**](https://github.com/Fanwu-long/name-that-llm) | LLM Forensics · Optimal Transport | `v2.0.0`: Multi-backbone likelihoods + Sinkhorn + Hungarian matching + zero-GPU 22-D/200k `OrthogonalStylometryClassifier` & FastAPI (`31` tests, `5/5` Spec Gate) | [Decision Showcase](https://fanwu-long.github.io/name-that-llm/) |
 | [**`spatial-gga`**](https://github.com/Fanwu-long/spatial-gga) | Real-Time Agents · Systems | 20 FPS vision-to-action control + offline protocol twin & Kaggle packager (`15` tests) | [20 FPS Video Demo](https://fanwu-long.github.io/spatial-gga/) |
 | [**`airline-satisfaction`**](https://github.com/Fanwu-long/airline-satisfaction) | Calibration · Tabular ML | **ReviewFlow**: score calibration, conformal prediction & missingness under fixed review budgets (CI-verified) | [Study Index](https://github.com/Fanwu-long/airline-satisfaction/blob/main/docs/INDEX.md) |
 | [**`EECS498`**](https://github.com/Fanwu-long/EECS498) | Computer Vision · Foundations | From-scratch PyTorch implementations (CNN, BN/Dropout, FCOS, Faster R-CNN, Transformers/ViT) | — |
